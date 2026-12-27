@@ -7,14 +7,21 @@
 من صفحة [آخر إصدار](https://github.com/akhtsar-dev/collect-releases/releases/latest):
 
 - **ويندوز:** `Collect.exe`
+- **ماك:** `Collect-mac.zip` (macOS 11 أو أحدث. على أجهزة M1 والأحدث بيحتاج Rosetta)
+
+### أول مرة على الماك
+
+1. فك الملف وانقل `Collect` لفولدر Applications.
+2. البرنامج مش موقّع من Apple، فأول مرة دوس عليه كليك يمين ثم **Open** ثم **Open**. في macOS 15 والأحدث: **Privacy & Security** ثم **Open Anyway**.
+3. من **Privacy & Security** فعّل Collect في **Accessibility** و**Input Monitoring** عشان الاختصارات، و**Screen Recording** عشان القراءة من الشاشة.
 
 ## الاختصارات
 
-| الاختصار | بيعمل إيه |
-|---|---|
-| `Ctrl+Alt+C` | بياخد النص المحدد، ولو مفيش تحديد بتحدد جزء من الشاشة ويقرا كلامه |
-| `Ctrl+Alt+X` | تحديد جزء من الشاشة على طول |
-| `Ctrl+Alt+V` | بيلصق كل اللي اتجمع بالترتيب |
+| ويندوز | ماك | بيعمل إيه |
+|---|---|---|
+| `Ctrl+Alt+C` | `Cmd+Option+C` | بياخد النص المحدد، ولو مفيش تحديد بتحدد جزء من الشاشة ويقرا كلامه |
+| `Ctrl+Alt+X` | `Cmd+Option+X` | تحديد جزء من الشاشة على طول |
+| `Ctrl+Alt+V` | `Cmd+Option+V` | بيلصق كل اللي اتجمع بالترتيب |
 
 ## الخصوصية
 
